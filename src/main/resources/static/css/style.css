@@ -1,0 +1,196 @@
+/*
+    Name: Lu Chenjingqi
+    Student ID: 4228122126
+    Assessment 2 - Part A: Wiki Administrator Login
+
+    style.css - the stylesheet used by login.html, welcome.html and error.html.
+    It is stored in src/main/resources/static/css so Spring Boot serves it
+    at /css/style.css without any extra configuration.
+*/
+
+/* Colour palette kept in one place so the whole app stays consistent. */
+:root {
+    --ink: #14212b;
+    --muted: #5d6d78;
+    --line: #dde5e8;
+    --brand: #1f6f78;
+    --brand-dark: #14525a;
+    --danger: #b3261e;
+    --paper: #ffffff;
+}
+
+/* Reset the browser's default margins and use a predictable box model. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Centre the card both vertically and horizontally. */
+body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    min-height: 100vh;
+    background: linear-gradient(140deg, #0f3d47 0%, #1f6f78 45%, #3f9c8f 100%);
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+/* The white card that holds the form or the message. */
+.card {
+    width: 100%;
+    max-width: 400px;
+    background: var(--paper);
+    border-radius: 16px;
+    padding: 34px 30px 22px;
+    box-shadow: 0 24px 60px rgba(4, 28, 33, 0.28);
+}
+
+/* Header with the round logo mark. */
+.card-head {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--brand), #3f9c8f);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+    display: grid;
+    place-items: center;
+}
+
+.card-head h1 {
+    font-size: 1.35rem;
+    letter-spacing: 0.2px;
+}
+
+.card-head p {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+/* Each label wraps its input, so the whole row is clickable. */
+.field {
+    display: block;
+    margin-bottom: 16px;
+}
+
+.field span {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+.field input {
+    width: 100%;
+    padding: 11px 13px;
+    font-size: 0.95rem;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.field input:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 3px rgba(31, 111, 120, 0.15);
+}
+
+/* Shared button style. */
+.btn {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px 16px;
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    background: var(--brand);
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.btn:hover {
+    background: var(--brand-dark);
+}
+
+/* Red variant used on the error page. */
+.btn-danger {
+    background: var(--danger);
+}
+
+.btn-danger:hover {
+    background: #8d1d17;
+}
+
+/* Result icon on the welcome / error pages. */
+.status-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+}
+
+.status-icon.success {
+    background: var(--brand);
+}
+
+.status-icon.error {
+    background: var(--danger);
+}
+
+.title {
+    text-align: center;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.message {
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--ink);
+}
+
+.subtle {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin: 8px 0 18px;
+}
+
+/* Small footer line at the bottom of the card. */
+.card-foot {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.3px;
+}

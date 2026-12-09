@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!--
+    Name: Lu Chenjingqi
+    Student ID: 4228122126
+    Assessment 2 - Part A: Wiki Administrator Login
+
+    error.html - shown when the username or password is wrong
+    (or when a field was left empty).
+-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login failed</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="page">
+
+    <main class="card">
+
+        <div class="status-icon error">!</div>
+
+        <h1 class="title">Login failed</h1>
+
+        <!-- th:text inserts the message that LoginController put in the Model -->
+        <p class="message" th:text="${errorMessage}">
+            Invalid username or password. Please check your details and try again.
+        </p>
+
+        <p class="subtle">Check that your username is lower case and that Caps Lock is off.</p>
+
+        <!-- @{/} takes the user back to the login form -->
+        <a class="btn btn-danger" th:href="@{/}">Try again</a>
+
+        <footer class="card-foot">
+            <span>BIT235 &middot; Assessment 2 &middot; Part A</span>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!--
+    Name: Lu Chenjingqi
+    Student ID: 4228122126
+    Assessment 2 - Part A: Wiki Administrator Login
+
+    welcome.html - shown when the username and password are correct.
+    The username is inserted into the page with th:text.
+-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="page">
+
+    <main class="card">
+
+        <div class="status-icon success">&#10003;</div>
+
+        <h1 class="title">Welcome</h1>
+
+        <!-- th:text puts the "username" value from the Model into the page -->
+        <p class="message">
+            Welcome, <strong th:text="${username}">user</strong>! You are signed in as the wiki administrator.
+        </p>
+
+        <p class="subtle">You can now manage pages, articles and users of the wiki.</p>
+
+        <!-- @{/} links back to the login screen -->
+        <a class="btn" th:href="@{/}">Back to login</a>
+
+        <footer class="card-foot">
+            <span>BIT235 &middot; Assessment 2 &middot; Part A</span>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

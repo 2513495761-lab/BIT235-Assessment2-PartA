@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+    Name: Lu Chenjingqi
+    Student ID: 4228122126
+    Assessment 2 - Part A: Wiki Administrator Login
+
+    login.html - the login screen (VIEW).
+    Thymeleaf turns this file into HTML and fills in the form fields using
+    the LoginForm object that LoginController puts in the Model.
+-->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki Administrator Login</title>
+    <!-- Static files (css, images) are served from src/main/resources/static -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="page">
+
+    <main class="card">
+
+        <header class="card-head">
+            <div class="logo">W</div>
+            <h1>Wiki Administrator</h1>
+            <p>Sign in to manage the wiki</p>
+        </header>
+
+        <!--
+            th:action="@{/login}" builds the URL /login.
+            method="post" sends the form data in the request body, which the
+            @PostMapping("/login") method in LoginController receives.
+        -->
+        <form class="form" th:action="@{/login}" method="post" th:object="${loginForm}">
+
+            <label class="field">
+                <span>Username</span>
+                <!-- th:field="*{username}" binds this input to LoginForm.username -->
+                <input type="text" th:field="*{username}" placeholder="Enter your username" autocomplete="username">
+            </label>
+
+            <label class="field">
+                <span>Password</span>
+                <!-- th:field="*{password}" binds this input to LoginForm.password -->
+                <input type="password" th:field="*{password}" placeholder="Enter your password" autocomplete="current-password">
+            </label>
+
+            <!-- Submitting the form sends a POST request to /login -->
+            <button type="submit" class="btn">Sign in</button>
+        </form>
+
+        <footer class="card-foot">
+            <span>BIT235 &middot; Assessment 2 &middot; Part A</span>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
