@@ -3,8 +3,8 @@ package com.example.wikiapp.repository;
 import org.springframework.stereotype.Repository;
 
 /*
- * Name: Lu Chenjingqi
- * Student ID: 4228122126
+ * Name: Lu Chen Jingqi
+ * Student ID: S1580905
  * Assessment 2 - Part A: Wiki Administrator Login
  *
  * CredentialRepository is the REPOSITORY layer of this application.

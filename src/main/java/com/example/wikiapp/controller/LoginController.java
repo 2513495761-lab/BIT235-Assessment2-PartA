@@ -9,8 +9,8 @@ import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
 
 /*
- * Name: Lu Chenjingqi
- * Student ID: 4228122126
+ * Name: Lu Chen Jingqi
+ * Student ID: S1580905
  * Assessment 2 - Part A: Wiki Administrator Login
  *
  * LoginController is the CONTROLLER layer of this application.
